@@ -20,10 +20,7 @@
   </a>
 </div>
 
-<br/>
-
-<!-- Bagian About Me + Gambar Nebula di Sisi Kanan -->
-<img align="right" width="240" src="[LINK_GAMBAR_NEBULA_KAMU](https://www.bing.com/images/search?view=detailV2&ccid=faj%2bSg0r&id=803558AC2FE2A3A058210EBA5B425097BFC46AF0&thid=OIP.faj-Sg0r0ySjTfUNxlHSSgHaFS&mediaurl=https%3a%2f%2fm.media-amazon.com%2fimages%2fI%2f81SNLEuNQuL.jpg&exph=1080&expw=1512&q=galaxy+tema&FORM=IRPRST&ck=2C8EF1F69711C0F3AA8B4823B1F095CD&selectedIndex=4&itb=0)" alt="Cosmic Nebula" style="border-radius: 16px;" />
+---
 
 ### 🌌 About Me
 Halo! Aku **Reva Meilinda**, penikmat langit malam, seni visual, dan dunia teknologi yang senang merangkai hal-hal fungsional dengan sentuhan desain yang estetik.
@@ -32,8 +29,6 @@ Halo! Aku **Reva Meilinda**, penikmat langit malam, seni visual, dan dunia tekno
 * ✨ **Preferensi & Hobi:** Astronomi, mendengarkan lagu, *art gallery*, desain estetik, & Matcha 🍵
 * 🎨 **Portofolio Karya:** [reva-meilinda.folio.page](https://reva-meilinda.folio.page/)
 * 📫 **Email:** `2512501566@student.budiluhur.ac.id`
-
-<br clear="both"/>
 
 ---
 
