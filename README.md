@@ -53,8 +53,7 @@ Halo! Aku **Reva Meilinda**, penikmat langit malam, seni visual, dan dunia tekno
 
 ### 📊 Cosmic GitHub Stats
 <div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=2512501566&show_icons=true&hide_border=true&bg_color=090d16&title_color=38bdf8&icon_color=c084fc&text_color=e2e8f0" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=2512501566&layout=compact&hide_border=true&bg_color=090d16&title_color=38bdf8&text_color=e2e8f0" />
+  <img src="https://streak-stats.demolab.com?user=2512501566&hide_border=true&background=090D16&stroke=1E40AF&ring=38BDF8&fire=C084FC&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=38BDF8&sideLabels=E2E8F0&dates=94A3B8" alt="GitHub Streak" />
 </div>
 
 ---
