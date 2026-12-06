@@ -1,4 +1,3 @@
-# Reva-Meilinda
 <!-- Banner Gelombang Nebula Biru-Ungu -->
 <div align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090d16,35:1e40af,70:7e22ce,100:38bdf8&height=210&section=header&text=Reva%20Meilinda&fontSize=42&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Astronomy%20%E2%80%A2%20Art%20Gallery%20%E2%80%A2%20Aesthetic%20Design%20%E2%80%A2%20Matcha&descAlignY=60&descSize=16" />
@@ -59,8 +58,8 @@ Halo! Aku **Reva Meilinda**, penikmat langit malam, seni visual, dan dunia tekno
 
 ### 📊 Cosmic GitHub Stats
 <div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=USERNAME_KAMU&show_icons=true&hide_border=true&bg_color=090d16&title_color=38bdf8&icon_color=c084fc&text_color=e2e8f0" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME_KAMU&layout=compact&hide_border=true&bg_color=090d16&title_color=38bdf8&text_color=e2e8f0" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=2512501566&show_icons=true&hide_border=true&bg_color=090d16&title_color=38bdf8&icon_color=c084fc&text_color=e2e8f0" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=2512501566&layout=compact&hide_border=true&bg_color=090d16&title_color=38bdf8&text_color=e2e8f0" />
 </div>
 
 ---
